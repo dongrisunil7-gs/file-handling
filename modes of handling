@@ -1,0 +1,14 @@
+# temp=open("demo.txt","r")
+# print(temp.read(10))
+
+
+# temp2=open("demo.txt","w")
+
+# temp2.write("hello from hyd")
+
+# file=open("demo2.txt","w")
+
+
+
+
+
